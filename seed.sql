@@ -36,16 +36,27 @@ INSERT INTO users (name, username, email, phone, password, balance) VALUES
 ('Bob', 'bob', 'bob@example.com', '+1-555-0101', '$2b$10$ilibROd7gIHhlQSWQ32n0OdGzPuPYVxQzR3LMfR7WF2GglADcuUWK', 0),
 ('Charlie', 'charlie', 'charlie@example.com', '+1-555-0102', '$2b$10$Ep/lp/gzriH41bSOQKGCrujr6W5lUBpbdmGupAaMJzoYB2TxGTGYO', 100000);
 
--- Insert sample items
+-- Insert sample items (Indonesian food catalog)
 INSERT INTO items (name, price, stock) VALUES
-('Laptop', 1000000, 10),
-('Mouse', 50000, 100),
-('Keyboard', 150000, 50),
-('Monitor', 300000, 20);
+('Nasi Goreng', 15000, 50),
+('Soto Ayam', 12000, 40),
+('Gado-Gado', 13000, 35),
+('Lumpia', 8000, 60),
+('Martabak Manis', 25000, 20),
+('Martabak Telur', 20000, 20),
+('Teh Tarik', 7000, 80),
+('Kopi Tubruk', 6000, 80),
+('Jus Jeruk', 10000, 45),
+('Es Teh Manis', 5000, 100),
+('Ayam Bakar', 30000, 25),
+('Rendang', 35000, 15),
+('Mie Goreng', 13000, 50),
+('Bakso', 14000, 40),
+('Pisang Goreng', 8000, 60);
 
 -- Insert sample transactions with descriptions
 INSERT INTO transactions (user_id, item_id, quantity, total, status, description) VALUES
-(1, 1, 1, 1000000, 'paid', 'Beli laptop untuk kerja'),
-(1, 2, 2, 100000, 'paid', 'Mouse cadangan'),
-(2, 3, 1, 150000, 'pending', 'Keyboard mekanikal'),
-(3, 4, 1, 300000, 'pending', 'Monitor 24 inch');
+(1, 1, 2, 30000, 'paid', 'Beli nasi goreng untuk makan siang'),
+(1, 7, 2, 14000, 'paid', 'Teh tarik hangat'),
+(2, 3, 1, 13000, 'pending', 'Gado-gado untuk makan sore'),
+(3, 5, 1, 25000, 'pending', 'Martabak manis coklat keju');
